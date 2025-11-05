@@ -1,0 +1,108 @@
+🚀 COMO EXECUTAR O PROJETO
+1. Instalação das dependências:
+bash
+pip install -r requirements.txt
+2. Executar o programa principal:
+bash
+python paises_api.py
+3. Consultar o banco de dados:
+bash
+python consultar_paises.py
+📊 EXEMPLO DE EXECUÇÃO
+Entrada do usuário:
+text
+🌎 SISTEMA DE CONSULTA DE PAÍSES
+==================================================
+
+Digite o nome de 3 países para consulta:
+
+📝 Digite o nome do 1º país: Brazil
+📝 Digite o nome do 2º país: France  
+📝 Digite o nome do 3º país: Japan
+Saída do sistema:
+text
+🔍 Buscando dados para: Brazil
+✅ Dados encontrados para: Brazil
+
+============================================================
+📋 DADOS DO PAÍS: Brazil
+============================================================
+🏛️  Nome Oficial: Federative Republic of Brazil
+📍 Capital: Brasília
+🌍 Continente: South America
+🗺️  Região: Americas
+📍 Sub-região: South America
+👥 População: 212,559,417 habitantes
+📏 Área: 8,515,767.00 km²
+💰 Moeda: Brazilian real (R$)
+🗣️  Idioma Principal: Portuguese
+⏰ Fuso Horário: UTC-05:00
+🎌 URL da Bandeira: https://flagcdn.com/w320/br.png
+
+✅ Dados de 'Brazil' inseridos no banco de dados!
+🖼️ CAPTURAS DE TELA ESPERADAS
+Tela de Execução Principal:
+text
+🌎 SISTEMA DE CONSULTA DE PAÍSES
+==================================================
+✅ Banco de dados 'paises.db' e tabela 'paises' criados com sucesso!
+
+Digite o nome de 3 países para consulta:
+
+📝 Digite o nome do 1º país: Brazil
+📝 Digite o nome do 2º país: France
+📝 Digite o nome do 3º país: Japan
+Tela de Consulta ao Banco:
+text
+📊 CONSULTA COMPLETA - TODOS OS PAÍSES ARMAZENADOS
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+🏛️  PAÍS: Brazil (ID: 1)
+────────────────────────────────────────────────────────────────────────────────
+📋 Nome Oficial: Federative Republic of Brazil
+📍 Capital: Brasília
+🌍 Continente: South America
+🗺️  Região: Americas
+📍 Sub-região: South America
+👥 População: 212,559,417 habitantes
+📏 Área: 8,515,767.00 km²
+💰 Moeda: Brazilian real (R$)
+🗣️  Idioma Principal: Portuguese
+⏰ Fuso Horário: UTC-05:00
+🎌 URL da Bandeira: https://flagcdn.com/w320/br.png
+📅 Data da Consulta: 2024-01-15 10:30:25
+💡 TECNOLOGIAS UTILIZADAS
+Python 3.12 - Linguagem de programação
+
+SQLite3 - Banco de dados embutido
+
+Requests - Cliente HTTP para APIs
+
+RestCountries API - Fonte de dados
+
+JSON - Formato de dados da API
+
+🛠️ PRINCIPAIS DESAFIOS E SOLUÇÕES
+Desafio 1: Estrutura complexa da API
+Solução: Implementação de extração robusta com fallbacks para dados opcionais
+
+Desafio 2: Tratamento de erros de conexão
+Solução: Timeouts e tratamento específico de exceções HTTP
+
+Desafio 3: Armazenamento eficiente
+Solução: Design de tabela SQLite otimizado com tipos de dados apropriados
+
+📈 RESULTADOS ALCANÇADOS
+✅ 100% dos requisitos atendidos
+✅ Código modular e bem documentado
+✅ Tratamento robusto de erros
+✅ Interface amigável com emojis
+✅ Armazenamento persistente eficiente
+
+🎯 CONCLUSÃO
+O projeto foi implementado com sucesso, atendendo a todos os requisitos solicitados. O sistema é robusto, user-friendly e preparado para expansões futuras. A integração entre API REST e banco de dados SQLite demonstra uma arququitetura eficiente para aplicações de coleta e armazenamento de dados.
+
+Desenvolvido por: Jadson Porto e Michael Ramos
+Data: 19-11-2025
+Tecnologias: Python, SQLite, REST API

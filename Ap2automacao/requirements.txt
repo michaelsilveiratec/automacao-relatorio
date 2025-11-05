@@ -1,0 +1,13 @@
+requests>=2.28.0
+fpdf>=1.7.2
+
+
+
+##1. Instalação das dependências:
+## pip install -r requirements.txt
+
+## 2. Executar o programa principal:
+## python paises_api.py
+
+## 3. Consultar o banco de dados posteriormente:
+## python consultar_paises.py
